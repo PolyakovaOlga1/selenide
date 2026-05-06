@@ -26,7 +26,6 @@ public class CardDeliveryTest {
         $("[data-test-id=date] input").doubleClick().sendKeys(date);
         $("[data-test-id=name] input").setValue("Иванов Иван");
         $("[data-test-id=phone] input").setValue("+79277845123");
-        //$x("//*[text()='Я соглашаюсь с условиями обработки и использования моих персональных данных']").click();
         $("[data-test-id=agreement]").click();
         $$("button").find(exactText("Забронировать")).click();
         $(byText("Успешно!")).shouldBe(visible, Duration.ofMillis(15000));
